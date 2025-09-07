@@ -1,0 +1,11 @@
+{% load static %}
+
+
+<link rel="stylesheet" href="{% static 'css/style.css'%}">
+{%block content%}{%endblock content%}
+
+
+{% include 'parts/navbar.html'%}
+{% block title %}{% endblock title %}
+
+{% include 'parts/footer.html'%}

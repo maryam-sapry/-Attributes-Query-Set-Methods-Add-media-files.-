@@ -1,0 +1,17 @@
+
+{% extends 'base.html'%} {% block content%} 
+<h1 style="text-align: center;">Welcome to products page</h1> 
+<div class="products">
+    {% for product in products %} 
+    <div class="product">
+        {% if product.imge %} 
+        <img src="{{ product.imge.url }}" alt="{{ product.name }}" class="product-image">
+        {% else %} 
+        <div class="no-image">No image available</div>
+        {% endif %} 
+        <p>{{ product.name }} <br> ${{ product.price }}</p>
+        <p>{{ product.description }}</p>
+    </div>
+    {% endfor %} 
+</div>
+{% endblock content%}
